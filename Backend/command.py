@@ -1,7 +1,7 @@
 import time
 import pyttsx3
 import speech_recognition as sr
-import eel
+import ell
 
 def speak(text):
     text = str(text)
